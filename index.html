@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+     <style>
+        body {
+            margin:0;
+            display:flex;
+            justify-content: center;
+            height: 100vh;
+            
+        }
+.main {
+    background-color: black;
+    border-radius: 15px;
+    overflow: hidden;
+}
+#display {
+    width:1000px;
+   padding:20px;
+   font-size:5rem ;
+   border:none;
+   background: hsl(0,0%,20%);
+   text-align: left;
+   color:white;
+
+}
+
+
+
+#cal {
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:10px;
+  padding:25px;
+}
+
+button {
+    width:100px;
+    height:100px;
+    border-radius:50px;
+     background-color: hsl(0,0%,30%);
+     color:white;
+     border:none;
+     font-size:3rem;
+     cursor: pointer;
+     font-weight:bold;
+}
+button :hover {
+    background: hsl(0,0%,30%);
+}
+button :active {
+    background:hsl(0,0%,30%);
+}
+
+#btn {
+    background-color: orange;
+}
+
+
+      
+    </style>
+    <head>
+         <title>calculator</title>
+        <body>
+            <div class ="main">
+                <input id = "display" readonly>
+                <div id = "cal">
+
+                    <button id ="btn" onclick="myFunction('+')">+</button>
+                    <button onclick="myFunction('7')">7</button>
+                    <button onclick="myFunction('8')">8</button>
+                    <button onclick="myFunction('9')">9</button>
+                    <button id ="btn" onclick="myFunction('-')">-</button>
+                    <button onclick="myFunction('4')">4</button>
+                    <button onclick="myFunction('5')">5</button>
+                    <button onclick="myFunction('6')">6</button>
+                    <button id ="btn" onclick="myFunction('*')">*</button>
+                    <button onclick="myFunction('1')">1</button>
+                    <button onclick="myFunction('2')">2</button>
+                    <button onclick="myFunction('3')">3</button>
+                    <button id ="btn" onclick="myFunction('/')">/</button>
+                    <button onclick="myFunction('4')">4</button>
+                    
+                    <button onclick="calculate('=')">=</button>
+                    <button onclick = "clearbutton()">AC</div>
+
+                    </div>
+
+            </div>
+        </body>
+    </head>
+</html>
+<script src ="script.js"></script>
